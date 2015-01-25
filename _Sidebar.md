@@ -1,0 +1,1 @@
+[vagueLog](http://taka-p.github.io/blog/)
