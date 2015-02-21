@@ -3,6 +3,6 @@
 * __Job:__       フロントエンドエンジニア
 * __Language:__  HTML5,CSS3,Javascript,PHP
 * __FrameWork:__ jQuery,Angular.js,Hnadlebars.js,Smarty,Wordpress
-* __Tools:__     Git,SVN,Sass,Grunt
+* __Tools:__     Git,SVN,Sass,Grunt,Vagrant
 * __Editor:__    SublimeText2,vim
 * __blog:__      [vagueLog](http://taka-p.github.io/blog/)
